@@ -1,6 +1,27 @@
 ﻿MR GREAT | DRAFT 6 UCIC
 
-Pembaruan STL 04 menyambungkan dinding dada ke empat dudukan baut badan. Gunakan 04_Dada_OLED.stl terbaru. Lihat MRGreat-Penampang.png untuk potongan lubang atas. Geometri kepala tetap sama dengan versi sebelumnya. Bagian 10 dan 11 kembali ke bentuk awal dari versi OLED. Di Blender pilih scene 01 untuk model utuh atau 02 untuk susunan bongkar. Layar dan baut pada foto merupakan ilustrasi pemasangan.
+Pembaruan STL 04 menyambungkan dinding dada ke empat dudukan baut badan. Gunakan 04_Dada_OLED.stl terbaru. Lihat MRGreat-Penampang.png untuk potongan lubang atas. Geometri kepala tetap sama dengan versi sebelumnya. Bagian 10 dan 11 kembali ke bentuk awal dari versi OLED. Di Blender pilih scene 01 untuk model utuh atau 02 untuk susunan bongkar. Layar, baut dan mur pada foto merupakan ilustrasi pemasangan.
+
+BAHU DENGAN BAUT TERBENAM
+
+Gunakan pasangan 07 + 13 untuk kanan dan 08 + 12 untuk kiri. Ganti kedua bagian pada setiap sisi bersama-sama. Tiang lama dan dudukan baru berbeda bentuk. Baut ini mengikat lengan ke pelat bahu. Tetap gunakan sekrup bawaan servo untuk poros horn.
+
+Baut per bahu — 2 buah M2 × 20 mm, panjang diukur dari bawah kepala, kepala silinder Ø4 mm dan tinggi maksimal 2 mm
+Mur per bahu — 2 mur segi enam M2, lebar sisi sejajar 4 mm, tebal 1,6 mm
+Jalur baut — Ø2,42 mm, jarak antarsumbu 25 mm, ceruk kepala Ø4,70 mm
+Dudukan — Tiang Ø7,96 mm, tebal nominal di bawah kepala baut 4,37 mm
+Penutup 16 — Ø4,35 × 1,65 mm, cetak empat buah jika diperlukan
+
+
+1. Cetak satu pasangan dahulu. Periksa ukuran baut dan mur aktual. Untuk bahu padat, gunakan pengaturan lokal 100% infill pada bagian bahu di 07 dan 08 serta tiang baut 12 dan 13. Periksa jalur dinding pada pratinjau slicer dan bersihkan penyangga dari ceruk. Hindari menambah beban seluruh lengan tanpa perlu.
+2. Masukkan mur ke ceruk dari sisi yang menghadap badan sebelum memasang pelat pada horn. Tahan mur agar tidak jatuh. Kunci horn di posisi netral dan pastikan kepala sekrup poros tidak mengganjal bahu.
+3. Geser bahu lurus ke kedua tiang sampai bidang penopang bertemu. Pasang dua baut dari luar, mulai dengan tangan, lalu kencangkan bergantian. Jika ada celah atau baut seret, lepaskan dan periksa kesesuaian. Jangan menarik kedua bagian secara paksa dengan baut.
+4. Uji satu lengan dari sudut kecil. Hentikan jika servo tertahan, panas, berdengung terus, atau lengan turun sendiri. Volume model lengan bertambah sekitar 24 cm³ per sisi. Berat hasil cetak bergantung pada bahan dan pengaturan isian.
+5. Setelah uji, pasang tutup putih 16 dengan pita perekat tipis yang bisa dilepas pada kepala baut. Tutup ini tidak mengunci sendiri. Biarkan terbuka jika perekat tidak menahan tutup dengan baik. Untuk servis, angkat tutup sebelum memasukkan obeng.
+
+
+Pemeriksaan digital. Keempat sumbu diperiksa pada empat radius dengan 360 arah per radius. Bidang kontak bertemu pada posisi rakitan. Simulasi pemasangan memakai 10 posisi per sisi pada pergeseran 0 sampai 13 mm. Uji ini belum mengukur kekuatan cetak, beban servo, atau ketahanan sambungan fisik.
+Lihat MRGreat-Penampang-Bahu.png dan MRGreat-Bahu.png.
 
 UJI MIKROFON
 Cetak 15 dahulu di skala 100% mm. Sampel ini sama dengan ceruk di telinga kanan robot (kiri saat dilihat dari depan). Ukuran luar sampel 25,5 mm. Gunakan modul INMP441 bulat diameter 14 mm tanpa deretan pin panjang. Ceruk 14,6 mm dan bukaan tengah 11,6 mm. Uji orientasi kabel di dua takikan, pasang dari luar dengan port suara menghadap keluar. Bibir menahan PCB ke arah dalam. Untuk pemasangan permanen rekatkan tepi PCB secukupnya tanpa menutup port suara. Ukuran PCB dan posisi pad berbeda antarprodusen. Jangan paksa jika tidak cocok.
@@ -40,4 +61,3 @@ gerak.csv dari revisi leher sebelumnya mencatat jarak dalam mm tiap 1 derajat da
 
 ISI PAKET
 Ikuti daftar cetak revisi OLED di atas. Sisi kiri dan kanan dari sudut pandang robot. Servo, elektronik, horn dan baut disediakan terpisah. STL menyatukan penahan speaker dengan kepala serta tangan dan dudukan baut dengan lengan. Bagian bahu sisi servo tetap terpisah. Permukaan tutup, pinggang, selendang, serta bagian dalam kaki dirapikan untuk cetak. Ada lubang ventilasi 3,2 mm di atas kaki yang tertutup pinggang saat dirakit. Periksa pratinjau tiap lapisan, terutama rongga dalam dan penyangga yang harus dilepas. File Blender mempertahankan objek sumber terpisah. Gunakan STL dalam paket ini untuk mencetak.
-
