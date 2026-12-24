@@ -1,0 +1,9 @@
+*.blend binary
+*.stl binary
+*.zip binary
+*.png binary
+*.csv -text
+*.txt -text
+*.md text eol=lf
+LICENSE text eol=lf
+NOTICE text eol=lf

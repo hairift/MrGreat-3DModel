@@ -1,0 +1,43 @@
+﻿MR GREAT | DRAFT 6 UCIC
+
+Pembaruan STL 04 menyambungkan dinding dada ke empat dudukan baut badan. Gunakan 04_Dada_OLED.stl terbaru. Lihat MRGreat-Penampang.png untuk potongan lubang atas. Geometri kepala tetap sama dengan versi sebelumnya. Bagian 10 dan 11 kembali ke bentuk awal dari versi OLED. Di Blender pilih scene 01 untuk model utuh atau 02 untuk susunan bongkar. Layar dan baut pada foto merupakan ilustrasi pemasangan.
+
+UJI MIKROFON
+Cetak 15 dahulu di skala 100% mm. Sampel ini sama dengan ceruk di telinga kanan robot (kiri saat dilihat dari depan). Ukuran luar sampel 25,5 mm. Gunakan modul INMP441 bulat diameter 14 mm tanpa deretan pin panjang. Ceruk 14,6 mm dan bukaan tengah 11,6 mm. Uji orientasi kabel di dua takikan, pasang dari luar dengan port suara menghadap keluar. Bibir menahan PCB ke arah dalam. Untuk pemasangan permanen rekatkan tepi PCB secukupnya tanpa menutup port suara. Ukuran PCB dan posisi pad berbeda antarprodusen. Jangan paksa jika tidak cocok.
+Acuan https://www.open-electronics.org/product/i2s-mems-microphone-breakout-inmp441/
+
+PANDUAN WARNA DAN RELIEF
+Gunakan render sebagai acuan cat. STL hanya menyimpan bentuk. Periksa alur kecil di pratinjau lapisan slicer sebelum mencetak. Uji pengaturan lapisan 0,12 hingga 0,16 mm bila menggunakan nozzle 0,4 mm. Jaga agar cat tidak masuk ke lubang sekrup, ceruk mikrofon, kisi audio dan soket servo.
+
+01  Wajah putih, alis hitam, mata gelap dan pipi merah muda. Ikuti alur dahi dengan warna kuning hingga ke belakang kepala. Antena dan rumah telinga biru. Bidang antara wajah dan telinga putih. Gunakan pita masking di bagian tanpa alur.
+02  Tutup belakang dan sekelilingnya kuning seluruhnya sampai ke bagian bawah. Bidang antara wajah dan telinga tetap putih. Lihat MRGreat-Belakang-Lurus.png.
+04 dan 05  Dada dan badan putih, tas biru, huruf UCIC kuning.
+07 dan 08  Bahu putih polos, lengan biru tua, sarung tangan biru cerah.
+10  Selendang biru polos.
+11  Tungkai dan sepatu biru tua. Cat seluruh panel depan dengan warna kuning sesuai foto sepatu. Gunakan pita masking tanpa tambahan lis. Sol tetap biru.
+12 dan 13  Bahu sisi servo putih.
+
+DRAFT 6 | REVISI OLED DAN RANGKA
+Cetak 01 sampai 08 dan 10 sampai 13 masing-masing sekali pada skala 100% mm. Nomor 09 sudah menyatu ke 06. File 14 hanya untuk uji. Nomor 14 dan 15 adalah potongan uji.
+
+Jendela OLED 23 x 13 mm tembus. Pasang modul dari dalam menghadap ke depan. Empat dudukan dengan jarak pusat 23,7 x 23,7 mm, lubang cetak diameter 2,08 mm, untuk sekrup kecil M1,6 dengan mur di sisi PCB. Cek jarak pusat, area aktif, konektor dan panjang sekrup sebelum mencetak semua bagian. Acuan Joy-IT SBC-OLED01
+https://www.joy-it.net/files/files/Produkte/SBC-OLED01/SBC-OLED01_Datasheet_2022-01-06.pdf
+
+Tempatkan rangka 06 antara dada 04 dan tas 05. Rapatkan empat bidang penyangga lalu pasang baut M2 x 30 dari depan dan mur M2 dari belakang. Kencangkan sedikit demi sedikit secara menyilang. Tulisan UCIC sudah menyatu dengan tas. Gambar berwarna merupakan acuan pengecatan. STL polos.
+
+MR GREAT   /   DRAFT 6    |    PETUNJUK CETAK
+
+Buka STL dalam milimeter pada skala 100%. Tiap file sudah dipusatkan sendiri di bidang cetak. Atur orientasi dan penyangga sesuai printer. Untuk posisi rakitan lihat Draft 6 di Blender.
+
+UJI DULU
+Cetak 03 (dudukan asli) dan 14 (potongan uji soket kepala). No. 14 tidak dipasang pada robot. Ukuran 03 harus 35,6 x 34 x 8,56 mm. Pasang horn + pada poros ES08MA di posisi tengah dengan sekrup bawaan. Hadapkan ceruk + ke bawah, pasang dudukan melalui slot dan pastikan ujung sekrup tidak menonjol di bawah horn. Uji pas soket. Acuan horn 31,6 mm, lebar lengan 5,3 mm, tebal 1,95 mm. Jika seret, cek ukuran horn dan kalibrasi cetak sebelum lanjut.
+
+UJI GERAK
+Pasang 04, 05, 06 dan servo untuk memeriksa gerak dengan potongan 14. Gunakan baut badan M2 x 30 mm dengan kepala maksimal 4 mm dan mur M2 sebagai acuan. Sebelum menutup kepala, kunci soket dari belakang. Sisakan kelonggaran kabel di sekitar sumbu putar. Mulai dari sudut kecil tanpa memaksa poros. Hentikan bila ada gesekan atau kabel tertarik. Ulangi saat kepala lengkap terpasang.
+
+HASIL DIGITAL
+gerak.csv dari revisi leher sebelumnya mencatat jarak dalam mm tiap 1 derajat dari -90 hingga +90, bukan batas perintah servo. Kode bergerak 130 kepala, 140 dudukan, 141 horn. Kode tetap 217 dada depan, 219 belakang, 22 dan 23 bagian bahu. Nilai 6 berarti minimal 6 mm. Tidak mencakup kelonggaran poros, lentur, ujung sekrup, kabel, atau toleransi hasil cetak.
+
+ISI PAKET
+Ikuti daftar cetak revisi OLED di atas. Sisi kiri dan kanan dari sudut pandang robot. Servo, elektronik, horn dan baut disediakan terpisah. STL menyatukan penahan speaker dengan kepala serta tangan dan dudukan baut dengan lengan. Bagian bahu sisi servo tetap terpisah. Permukaan tutup, pinggang, selendang, serta bagian dalam kaki dirapikan untuk cetak. Ada lubang ventilasi 3,2 mm di atas kaki yang tertutup pinggang saat dirakit. Periksa pratinjau tiap lapisan, terutama rongga dalam dan penyangga yang harus dilepas. File Blender mempertahankan objek sumber terpisah. Gunakan STL dalam paket ini untuk mencetak.
+

@@ -1,0 +1,15 @@
+Mr Great 3D Model — Draft 6
+Hak Cipta © 2026 Muhammad Arif Triyana atas materi miliknya.
+
+Model ini melanjutkan rancangan awal rekan tim Mr Great untuk robot UCIC.
+Nama, logo, dan identitas visual Universitas Catur Insan Cendekia serta
+kontribusi pihak lain tetap tunduk pada hak masing-masing pemiliknya.
+
+Proyek robot dan firmware terkait berada di repositori terpisah.
+https://github.com/hairift/MrGreat-Robot-v1.1-main
+Lisensi dan atribusi dependensi firmware tercantum di repositori tersebut.
+
+Nama Blender, ES08MA, INMP441 dan modul OLED dipakai untuk mengidentifikasi
+alat serta komponen acuan. Berkas panduan menyertakan tautan referensi
+ukuran. Komponen elektronik dan perangkat lunak pihak ketiga tersebut
+tidak disertakan dalam paket cetak.

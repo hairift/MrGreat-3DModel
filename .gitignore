@@ -1,0 +1,12 @@
+*.blend[0-9]*
+*.blend.ori
+*.blend@
+/Print Robot UCIC.blend
+/3D_Puppy_3mf.3mf*
+/Hasil_Asli/
+/MR GREAT/
+/STL Draft 6 (*).zip
+/STL Draft 6/finalBiru.png
+Thumbs.db
+.DS_Store
+.env
